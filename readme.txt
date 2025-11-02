@@ -3,3 +3,4 @@ Added a new line of text.
 Another change to readme.
 Small change 1.
 Small change 2.
+Final line.
